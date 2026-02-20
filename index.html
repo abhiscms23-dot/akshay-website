@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Akshay Sabha | The Legend</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Outfit:wght@700;800&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- Login/Intro Screen -->
+    <div id="login-screen" class="login-screen">
+        <div class="login-card">
+            <img src="C:/Users/aswin/.gemini/antigravity/brain/e2d1dd7e-ccce-4bb2-bba7-ab2de82da8f5/uploaded_media_0_1771600280426.jpg"
+                alt="Akshay Sabha portrait">
+            <h2>Identify Yourself</h2>
+            <p style="margin: 10px 0 20px; color: var(--text-dim);">Are you ready to witness the greatness of Akshay
+                Sabha?</p>
+            <button class="login-btn" onclick="unlockGreatness()">Unlock the Legend</button>
+        </div>
+    </div>
+
+    <!-- Main Content (Initially Hidden) -->
+    <div id="main-content" class="main-content">
+
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="hero-text">
+                <h1>Akshay Sabha</h1>
+                <div class="stats-card">
+                    <p><strong>Age:</strong> 20 Standard Human Years</p>
+                    <p><strong>Species:</strong> Main Character</p>
+                    <p><strong>Current Status:</strong> Mission Accomplished</p>
+                </div>
+                <div style="margin-top: 2rem;">
+                    <p class="text-funny">"I didn't choose the sunglasses life, the sunglasses life chose me."</p>
+                    <p style="margin-top: 1rem; color: var(--text-dim); max-width: 500px;">
+                        At just 20, Akshay has mastered the art of looking professional while secretly wondering if he
+                        left the iron on.
+                        Legend says he can debug code just by staring at it intensely through his shades.
+                        He's not just a guy; he's a vibe.
+                    </p>
+                </div>
+            </div>
+
+            <div class="hero-image-grid">
+                <!-- Image with sunglasses -->
+                <img src="C:/Users/aswin/.gemini/antigravity/brain/e2d1dd7e-ccce-4bb2-bba7-ab2de82da8f5/uploaded_media_1_1771600280426.jpg"
+                    alt="Akshay with sunglasses" style="grid-row: span 2;">
+                <!-- Other portraits -->
+                <img src="C:/Users/aswin/.gemini/antigravity/brain/e2d1dd7e-ccce-4bb2-bba7-ab2de82da8f5/uploaded_media_2_1771600280426.jpg"
+                    alt="Akshay smiling">
+                <img src="C:/Users/aswin/.gemini/antigravity/brain/e2d1dd7e-ccce-4bb2-bba7-ab2de82da8f5/uploaded_media_0_1771600280426.jpg"
+                    alt="Akshay looking serious">
+            </div>
+        </section>
+
+        <!-- Gallery/About Section -->
+        <section style="text-align: center; border-top: 1px solid rgba(255,255,255,0.05);">
+            <h2 style="font-size: 3rem; margin-bottom: 3rem;">Why Akshay?</h2>
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem;">
+                <div class="stats-card">
+                    <h3>99% Charisma</h3>
+                    <p>The other 1% is caffeine and memes.</p>
+                </div>
+                <div class="stats-card">
+                    <h3>Pro Level Swag</h3>
+                    <p>Look at those shades. Need we say more?</p>
+                </div>
+                <div class="stats-card">
+                    <h3>Tech Wizard</h3>
+                    <p>Successfully installed Winamp in 2024. Probably.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Celebration Section -->
+        <section class="celebration">
+            <div class="oen-badge">🏆</div>
+            <p style="text-transform: uppercase; letter-spacing: 4px; font-weight: 600; color: var(--primary);">Breaking
+                News</p>
+            <h2 class="congrats-text">Congratulations Akshay!</h2>
+            <div style="font-size: 1.5rem; max-width: 600px; margin: 0 auto;">
+                <p>The rumors are true! Akshay Sabha has officially been placed at <strong>OEN Company</strong>.</p>
+                <p style="margin-top: 1rem; color: var(--text-dim);">OEN doesn't know what just hit them. Productivity
+                    is about to reach illegal levels.</p>
+            </div>
+            <div style="margin-top: 3rem;">
+                <img src="C:/Users/aswin/.gemini/antigravity/brain/e2d1dd7e-ccce-4bb2-bba7-ab2de82da8f5/uploaded_media_1_1771600280426.jpg"
+                    alt="Akshay"
+                    style="width: 200px; border-radius: 50%; border: 4px solid var(--secondary); box-shadow: 0 0 30px rgba(251, 191, 36, 0.4);">
+            </div>
+        </section>
+
+        <footer style="padding: 50px; text-align: center; color: var(--text-dim); font-size: 0.9rem;">
+            &copy; 2025 Legend of Akshay. All Rights Reserved. Not a bug, just a feature.
+        </footer>
+    </div>
+
+    <!-- Confetti Canvas -->
+    <canvas id="confetti" class="confetti-container"></canvas>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
